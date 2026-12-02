@@ -1,0 +1,1 @@
+{"description":"VOIDHARVEST: Neon Salvage Run — an original neon space arcade game for make.fun","name":"best-arcade-game-01","private":true,"scripts":{"build":"node main.ts","serve":"node serve.ts","test":"node test/test.mjs"},"type":"module","version":"1.0.0"}
